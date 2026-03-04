@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legado Verbal | Alunos do 9°A</title>
+    
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e67e22;
+            --bg: #f4f7f6;
+            --text: #333;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: var(--text); 
+            margin: 0; 
+            background-color: var(--bg); 
+        }
+
+        nav {
+            background: var(--white);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { 
+            font-weight: 800; 
+            color: var(--primary); 
+            font-size: 1.4rem; 
+            letter-spacing: -1px;
+        }
+        .logo span { color: var(--secondary); }
+
+        .nav-links a { 
+            text-decoration: none; 
+            color: var(--text); 
+            margin-left: 20px; 
+            font-size: 0.9rem; 
+            font-weight: 500;
+            transition: 0.3s; 
+        }
+        .nav-links a:hover { color: var(--secondary); }
+
+        header { 
+            background: linear-gradient(135deg, var(--primary) 0%, #1a252f 100%); 
+            color: white; 
+            padding: 4rem 1rem; 
+            text-align: center; 
+        }
+
+        .container { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+
+        section { 
+            background: var(--white); 
+            padding: 35px; 
+            border-radius: 15px; 
+            margin-bottom: 30px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03); 
+        }
+
+        h2 { color: var(--primary); border-left: 5px solid var(--secondary); padding-left: 15px; margin-top: 0; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 25px; }
+        .box { padding: 20px; background: #f8fafc; border-radius: 10px; border: 1px solid #edf2f7; }
+        .box h3 { color: var(--secondary); margin-top: 0; }
+        .highlight { font-weight: bold; color: var(--accent); }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 25px; border-radius: 8px; overflow: hidden; }
+        th { background: var(--primary); color: white; padding: 15px; text-align: left; }
+        td { padding: 15px; border-bottom: 1px solid #eee; background: white; }
+
+        footer { 
+            background: #1a252f; color: white; text-align: center; 
+            padding: 3rem 1rem; margin-top: 60px; 
+        }
+        .footer-brand { font-size: 1.5rem; font-weight: bold; margin-bottom: 10px; }
+        .credits { opacity: 0.8; font-size: 0.9rem; line-height: 1.8; }
+
+        @media (max-width: 600px) { .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Legado<span>Verbal</span></div>
+        <div class="nav-links">
+            <a href="#perfeito">Perfeito</a>
+            <a href="#imperfeito">Imperfeito</a>
+            <a href="#maisqueperfeito">Mais-que-perfeito</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Explorando o Pretérito</h1>
+        <p>Projeto Educacional dos Alunos do 9°A</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="perfeito">
+            <h2>Pretérito Perfeito</h2>
+            <p>O tempo da ação concluída. É utilizado para relatar fatos que se encerraram totalmente antes do momento da fala.</p>
+
+            <div class="grid">
+                <div class="box">
+                    <h3>Forma Simples</h3>
+                    <p>Foco na conclusão imediata e pontual.</p>
+                    <p class="highlight">Ex: "Eu estudei ontem."</p>
+                </div>
+                <div class="box">
+                    <h3>Forma Composta</h3>
+                    <p>Indica uma ação que se repete até o presente.</p>
+                    <p class="highlight">Ex: "Eu tenho estudado muito."</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="imperfeito">
+            <h2>Pretérito Imperfeito</h2>
+            <p>Indica continuidade ou hábitos passados. Descreve rotinas ou ações que não foram finalizadas no momento em que ocorreram.</p>
+            <div class="box">
+                <p><strong>Uso Sugerido:</strong> Ideal para descrever cenários e rotinas antigas.</p>
+                <p class="highlight">Ex: "Nós estudávamos juntos todos os dias."</p>
+            </div>
+        </section>
+
+        <section id="maisqueperfeito">
+            <h2>Pretérito Mais-que-perfeito</h2>
+            <p>Situa uma ação ocorrida antes de outra que também já é passada. É o famoso "passado anterior ao passado".</p>
+            
+            <div class="grid">
+                <div class="box" style="border-left-color: #27ae60;">
+                    <h3>Simples</h3>
+                    <p>Estilo clássico.</p>
+                    <p class="highlight">Ex: "Eu estudara."</p>
+                </div>
+                <div class="box" style="border-left-color: #27ae60;">
+                    <h3>Composto</h3>
+                    <p>Estilo usual.</p>
+                    <p class="highlight">Ex: "Eu tinha estudado."</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="resumo">
+            <h2>Quadro Comparativo</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tempo Verbal</th>
+                        <th>Verbo Exemplo</th>
+                        <th>Conceito Chave</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Perfeito</strong></td>
+                        <td>Eu aprendi</td>
+                        <td>Ação encerrada.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Imperfeito</strong></td>
+                        <td>Eu aprendia</td>
+                        <td>Ação habitual.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mais-que-perfeito</strong></td>
+                        <td>Eu tinha aprendido</td>
+                        <td>Passado anterior.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <footer>
+        <div class="footer-brand">Legado Verbal</div>
+        <div class="credits">
+            Desenvolvido por <strong>Ryan Coutinho</strong> & <strong>Ana Beatriz Magalhães</strong><br>
+            Alunos do <strong>9°A</strong> &bull; 2026<br>
+            &copy; Portal de Estudos Gramaticais
+        </div>
+    </footer>
+
+</body>
+</html>
